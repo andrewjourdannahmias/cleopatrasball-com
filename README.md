@@ -182,7 +182,7 @@ index.html	The full single-page site: self-contained HTML, CSS, JavaScript, and 
 CNAME	Custom domain for GitHub Pages: https://cleopatrasball.com/
 README.md	This file
 
-Visitors are served through Cloudflare from a copy of the main branch. GitHub Pages also deploys main from the root, but visitors are not served that copy. The site loads Google Fonts (Limelight, Cinzel Decorative, Cormorant Garamond, Jost, and Noto Sans Egyptian Hieroglyphs) and has no other external dependencies. Interest registration uses an explicit email link; there is no online registration backend.
+Visitors are served through Cloudflare from a copy of the main branch. GitHub Pages also deploys main from the root, but visitors are not served that copy. The fonts (Limelight, Cinzel Decorative, Cormorant Garamond, Jost, and Noto Sans Egyptian Hieroglyphs) are self-hosted in `fonts/` under the SIL Open Font License 1.1 (license texts in `fonts/licenses/`), so the site has no external dependencies and sends no visitor requests to Google. Interest registration uses an explicit email link; there is no online registration backend.
 
 Legal Notice
 
@@ -207,7 +207,7 @@ python3 -m http.server 8000
 ```
 
 Open http://localhost:8000/; stop the preview with Ctrl+C.
-An internet connection is needed for externally loaded fonts.
+Fonts are served from `fonts/`, so the preview works offline.
 
 ### Validation and publishing
 
