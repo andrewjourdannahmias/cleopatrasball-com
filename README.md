@@ -2,7 +2,7 @@ Cleopatra's Ball
 
 ## What the owner needs to know
 
-The website runs on GitHub Pages. You do not need to run commands to keep it online.
+The live website at https://cleopatrasball.com/ is served through Cloudflare from a copy of this repository. Merging to `main` does not update the live site by itself; the served copy must be updated as well.
 The preview and validation commands are for whoever makes website changes.
 
 - Keep the domain registration renewed and account recovery details current.
@@ -182,7 +182,7 @@ index.html	The full single-page site: self-contained HTML, CSS, JavaScript, and 
 CNAME	Custom domain for GitHub Pages: https://cleopatrasball.com/
 README.md	This file
 
-Hosted on GitHub Pages from the root of the main branch. The site loads Google Fonts (Limelight, Cinzel Decorative, Cormorant Garamond, Jost, and Noto Sans Egyptian Hieroglyphs) and has no other external dependencies. Interest registration uses an explicit email link; there is no online registration backend.
+Visitors are served through Cloudflare from a copy of the main branch. GitHub Pages also deploys main from the root, but visitors are not served that copy. The site loads Google Fonts (Limelight, Cinzel Decorative, Cormorant Garamond, Jost, and Noto Sans Egyptian Hieroglyphs) and has no other external dependencies. Interest registration uses an explicit email link; there is no online registration backend.
 
 Legal Notice
 
@@ -212,7 +212,7 @@ An internet connection is needed for externally loaded fonts.
 ### Validation and publishing
 
 
-Canonical website: https://cleopatrasball.com/. GitHub Pages publishes main from the root; preserve CNAME.
+Canonical website: https://cleopatrasball.com/. GitHub Pages deploys main from the root and uses CNAME, so preserve it. The live site is served through Cloudflare from a separate copy of this repository; update that copy after merging.
 
 Run `python3 scripts/check_site.py` before opening a pull request. GitHub Actions checks metadata, local links and publishing files. Also review mobile and desktop layouts and email links.
 
