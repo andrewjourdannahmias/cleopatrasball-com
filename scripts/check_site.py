@@ -46,4 +46,12 @@ assert urls=={"https://cleopatrasball.com/"}
 assert '<form' not in texts["index.html"], "Connect and validate a real submission service before restoring a form"
 assert "2028-08-25T20:00:00-07:00" not in texts["index.html"], "Placeholder countdown must not return"
 assert "Strictly 21+" in texts["index.html"] and "21 or older" in texts["index.html"], "Keep the 21+ age requirement visible (state regulations)"
-print("PASS: page, local links, metadata, publishing files and 21+ age notice")
+# Fonts are self-hosted so visitors' IP addresses are not sent to Google Fonts.
+font_css=ROOT/"fonts"/"fonts.css"
+font_files=re.findall(r"url\('([^']+)'\)", font_css.read_text())
+assert font_files and all((font_css.parent/f).is_file() for f in font_files), "fonts/fonts.css points to a missing font file"
+assert re.search(r"^\s*cp -r --parents fonts _site/$", (ROOT/".github/workflows/publish-pages.yml").read_text(), re.M), "publish-pages.yml must publish the fonts folder"
+for path, text in texts.items():
+    assert "fonts.googleapis.com" not in text and "fonts.gstatic.com" not in text, path+": load fonts from fonts/, not Google Fonts"
+    assert "fonts/fonts.css" in text, path+": missing self-hosted fonts stylesheet"
+print("PASS: page, local links, metadata, publishing files, self-hosted fonts and 21+ age notice")
