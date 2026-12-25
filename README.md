@@ -186,13 +186,13 @@ Visitors are served through Cloudflare from a copy of the main branch. GitHub Pa
 
 Legal Notice
 
-Cleopatra's Ball is an event concept in development by Andrew Jourdan and is not yet a registered business. No tickets are currently for sale. Andrew Nahmias (Andrew Jourdan) reserves his rights in cleopatrasball.com and in the original writing, artwork and code he owns.
+Cleopatra's Ball is an event concept in development by Andrew Jourdan Nahmias and is not yet a registered business. No tickets are currently for sale. Andrew Jourdan Nahmias reserves his rights in cleopatrasball.com and in the original writing, artwork and code he owns.
 
 Sphere and Sphere Immersive Sound are trademarks of Sphere Entertainment Co. HOLOPLOT is a trademark of HOLOPLOT GmbH. Blue Man Group is a trademark of its owner, and the Blue Man Theater is named only as a prospective room. Venue technology is described from public information. Luxor is a trademark of its owner, and the resort is operated by MGM Resorts International. Both are named only as prospective venues; the renderings on the website are original artistic concepts, and no affiliation with, sponsorship by, or endorsement from either venue, its owners, or any casino, brand, or artist is stated or implied.
 
 Venue, dates, performers, fashion partners, and sponsors are subject to final signed agreements. The Lotus is a nicotine-free, drug-free, fragrance and light wearable in development; full ingredients will be published before launch. All events are open to all guests 21 and over without regard to any protected characteristic.
 
-© 2026 Andrew Nahmias (Andrew Jourdan)
+© 2026 Andrew Jourdan Nahmias
 
 
 ## For developers
