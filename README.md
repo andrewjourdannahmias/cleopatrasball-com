@@ -186,13 +186,13 @@ Visitors are served through Cloudflare from a copy of the main branch. GitHub Pa
 
 Legal Notice
 
-Cleopatra's Ball is an event concept in development by Andrew Jourdan and is not yet a registered business. No tickets are currently for sale. All rights to the cleopatrasball.com domain and the original content of this site and repository belong to Andrew Jourdan.
+Cleopatra's Ball is an event concept in development by Andrew Jourdan Nahmias and is not yet a registered business. No tickets are currently for sale. Andrew Jourdan Nahmias reserves his rights in cleopatrasball.com and in the original writing, artwork and code he owns.
 
 Sphere and Sphere Immersive Sound are trademarks of Sphere Entertainment Co. HOLOPLOT is a trademark of HOLOPLOT GmbH. Blue Man Group is a trademark of its owner, and the Blue Man Theater is named only as a prospective room. Venue technology is described from public information. Luxor is a trademark of its owner, and the resort is operated by MGM Resorts International. Both are named only as prospective venues; the renderings on the website are original artistic concepts, and no affiliation with, sponsorship by, or endorsement from either venue, its owners, or any casino, brand, or artist is stated or implied.
 
 Venue, dates, performers, fashion partners, and sponsors are subject to final signed agreements. The Lotus is a nicotine-free, drug-free, fragrance and light wearable in development; full ingredients will be published before launch. All events are open to all guests 21 and over without regard to any protected characteristic.
 
-© 2026 Andrew Jourdan
+© 2026 Andrew Jourdan Nahmias
 
 
 ## For developers
@@ -219,3 +219,7 @@ Run `python3 scripts/check_site.py` before opening a pull request. GitHub Action
 Interest registration uses email only. The former form did not send or save entries and has been removed. No precise countdown should be published until an opening date is confirmed.
 
 Protect main with pull requests and the required Site checks job, block force pushes and deletion, and enable merged-branch cleanup. Verify Pages HTTPS, domain ownership verification, registrar transfer lock, auto-renewal, DNSSEC and mailbox delivery separately.
+
+## Protecting unpublished work
+
+See the [rights notice](LICENSE) for reuse and attribution terms. Keep unpublished plans, pricing, partner negotiations and other confidential details out of website files, commit history, issues and pull requests. Use access-controlled storage and agree on confidentiality terms before sharing sensitive details. A copyright notice does not make public information confidential.
